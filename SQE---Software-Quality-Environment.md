@@ -1,3 +1,4 @@
+# SQE   Software Quality Environment
 SQE attempts to provide first-class NetBeans IDE integration for different software quality tools.
 
 ## Getting SQE
