@@ -1,1 +1,0 @@
-![SQE Logo](https://raw.githubusercontent.com/sqe-team/sqe-team.github.io/master/images/sqe.png)
