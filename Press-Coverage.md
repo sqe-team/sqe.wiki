@@ -8,8 +8,6 @@
  * [How to find & install FindBugs plug-in for NetBeans](http://blogs.oracle.com/charliebrown/entry/how_to_find_install_findbugs)
 * [Java Evangelist John Yeary's Blog](http://javaevangelist.blogspot.com)
  * [FindBugs Installation in Netbeans 5.5](http://javaevangelist.blogspot.com/2006/11/findbugs-installation-in-netbeans-55.html)
-* [Kelly O'Hair's Blog](http://weblogs.java.net/blog/kellyohair)
- * [My Ant Adventure](http://weblogs.java.net/blog/kellyohair/archive/2007/01/my_ant_adventur_1.html)
 * [Charles Beckham's Weblog](http://blogs.oracle.com/cbeckham)
  * [FindBugs-Plugin for NetBeans](http://blogs.oracle.com/cbeckham/entry/findbugs_plugin_for_netbeans)
 * [Tor Norbye's Weblog](http://blogs.oracle.com/tor)
