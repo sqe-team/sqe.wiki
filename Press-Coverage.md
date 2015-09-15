@@ -16,8 +16,12 @@
  * [More on Nullness](http://blogs.oracle.com/tor/entry/more_on_nullness)
  * [Code Advice #13: Don't spot-fix null pointer exceptions](http://blogs.oracle.com/tor/entry/code_advice_13_don_t)
  * [Code Advice #11: Initialize fields using the property name](http://blogs.oracle.com/tor/entry/code_advice_11_initialize_fields)
-* Bugdatabase
+* [Java Bugdatabase](http://bugs.java.com/bugdatabase/)
  * [FindBugs: 419 "bugs" in javac](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=6419915)
-* NetBeans Weekly News
+* [NetBeans Weekly News](https://netbeans.org/community/news/newsletter)
  * [Issue #226 - Jan 25, 2006](http://www.netbeans.org/community/news/newsletter/2006-01-25.html)
-* ...
+* [JavaWorld](http://www.javaworld.com)
+ * [
+NetBeans 7 and Software Quality Environment](http://www.javaworld.com/article/2074336/core-java/netbeans-7-and-software-quality-environment.html)
+* [Dustin's Software Development Cogitations and Speculations](http://marxsoftware.blogspot.de)
+ * [Configuring SQE Plugins in NetBeans 7](http://marxsoftware.blogspot.de/2011/08/configuring-sqe-plugins-in-netbeans-7.html)
